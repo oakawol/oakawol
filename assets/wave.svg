@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="animated waves">
+  <rect width="1200" height="180" fill="#0d1117"/>
+  <path fill="#312e81" opacity="0.75" d="M0,90 C180,40 340,140 560,95 C780,50 950,140 1200,85 L1200,180 L0,180 Z">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0,90 C180,40 340,140 560,95 C780,50 950,140 1200,85 L1200,180 L0,180 Z;M0,70 C200,130 380,45 600,105 C820,160 980,55 1200,105 L1200,180 L0,180 Z;M0,90 C180,40 340,140 560,95 C780,50 950,140 1200,85 L1200,180 L0,180 Z"/>
+  </path>
+  <path fill="#7c3aed" opacity="0.65" d="M0,115 C220,70 400,155 640,112 C860,72 1010,150 1200,108 L1200,180 L0,180 Z">
+    <animate attributeName="d" dur="5.5s" repeatCount="indefinite" values="M0,115 C220,70 400,155 640,112 C860,72 1010,150 1200,108 L1200,180 L0,180 Z;M0,100 C240,150 430,72 660,126 C880,176 1030,84 1200,128 L1200,180 L0,180 Z;M0,115 C220,70 400,155 640,112 C860,72 1010,150 1200,108 L1200,180 L0,180 Z"/>
+  </path>
+  <path fill="#06b6d4" opacity="0.55" d="M0,140 C260,105 460,168 700,138 C920,110 1060,162 1200,136 L1200,180 L0,180 Z">
+    <animate attributeName="d" dur="4.5s" repeatCount="indefinite" values="M0,140 C260,105 460,168 700,138 C920,110 1060,162 1200,136 L1200,180 L0,180 Z;M0,128 C280,164 500,112 720,150 C930,184 1070,122 1200,150 L1200,180 L0,180 Z;M0,140 C260,105 460,168 700,138 C920,110 1060,162 1200,136 L1200,180 L0,180 Z"/>
+  </path>
+  <text x="600" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="5" fill="#ffffff">SHIP IT AFTER DARK</text>
+</svg>
