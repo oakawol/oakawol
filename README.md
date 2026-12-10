@@ -97,7 +97,7 @@ const oakawol = {
 
 <img width="95%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
 
-<sub>Auto-generated daily by GitHub Actions - the skyline of every commit.</sub>
+
 
 </div>
 
