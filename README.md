@@ -19,8 +19,20 @@
 ```ts
 const oakawol = {
   pronouns: "he/him",
-  builds: ["multiplayer games", "live classrooms", "AI tools", "Discord bots"],
-  stack: ["TypeScript", "JavaScript", "Python", "Node.js"],
+  builds: [
+    "Indore Life - persistent co-op life/crime sim, AI NPCs with memory",
+    "Nexora - real-time live classroom platform",
+    "DocProve - AI document verification, OCR + face match",
+    "Rail Samanvay - digitising Indian Railways track logs (SIH 2025)",
+    "Discord bots, multi-model AI tools, 3D concept sites",
+  ],
+  stack: {
+    languages: ["TypeScript", "JavaScript", "Python"],
+    frontend: ["React", "Vite", "Tailwind", "Phaser", "Three.js"],
+    backend: ["Node.js", "FastAPI", "WebSockets", "SQLite", "PostgreSQL"],
+    ai: ["LLM APIs", "EasyOCR", "face verification", "AI NPC memory"],
+    devops: ["Docker", "GitHub Actions", "Netlify", "Vercel", "Railway"],
+  },
   principle: "Best code is the code that ships - then survives real users.",
   currently: "Turning Indore into a playable, persistent world",
 };
