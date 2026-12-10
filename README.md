@@ -20,26 +20,26 @@
 const oakawol = {
   pronouns: "he/him",
   builds: [
-    "Indore Life - persistent co-op life/crime sim, AI NPCs with memory",
-    "Nexora - real-time live classroom platform",
-    "DocProve - AI document verification, OCR + face match",
-    "Rail Samanvay - digitising Indian Railways track logs (SIH 2025)",
+    "Indore Life: persistent co-op life/crime sim, AI NPCs with memory",
+    "Nexora: real-time live classroom platform",
+    "DocProve: AI document verification, OCR + face match",
+    "Rail Samanvay: digitising Indian Railways track logs (SIH 2025)",
     "Discord bots, multi-model AI tools, 3D concept sites",
   ],
   stack: {
-    languages: ["TypeScript", "JavaScript", "Python"],
+    languages: ["TypeScript", "JavaScript", "Python", "C++", "Java"],
     frontend: ["React", "Vite", "Tailwind", "Phaser", "Three.js"],
-    backend: ["Node.js", "FastAPI", "WebSockets", "SQLite", "PostgreSQL"],
+    backend: ["MERN", "Django", "FastAPI", "WebSockets", "MongoDB", "PostgreSQL"],
     ai: ["LLM APIs", "EasyOCR", "face verification", "AI NPC memory"],
-    devops: ["Docker", "GitHub Actions", "Netlify", "Vercel", "Railway"],
+    cloud: ["AWS", "GCP", "Azure", "Oracle Cloud", "Docker", "GitHub Actions"],
   },
-  principle: "Best code is the code that ships - then survives real users.",
+  principle: "Best code is the code that ships, then survives real users.",
   currently: "Turning Indore into a playable, persistent world",
 };
 ```
 
 > I don't collect tutorials. I build worlds, wire them to real-time servers,
-> give the NPCs a memory - and then find out what breaks at 2 a.m.
+> give the NPCs a memory, and then find out what breaks at 2 a.m.
 
 <div align="center">
 
@@ -57,9 +57,9 @@ const oakawol = {
 
 | Project | What it is | Stack |
 |:---|:---|:---|
-| **[🌃 Sims4 - Indore Life](https://github.com/oakawol/Sims4)** | A persistent private co-op life-and-crime sim set in a fictional Indore - Rajwada to Sarafa, AI NPCs with memory, a family saga that keeps going while you're offline. | `TypeScript` `Vite` `Node` `WebSocket` `SQLite` `Docker` |
+| **[🌃 Sims4: Indore Life](https://github.com/oakawol/Sims4)** | A persistent private co-op life-and-crime sim set in a fictional Indore, from Rajwada to Sarafa, AI NPCs with memory, a family saga that keeps going while you're offline. | `TypeScript` `Vite` `Node` `WebSocket` `SQLite` `Docker` |
 | **[🎓 nexora](https://github.com/oakawol/nexora)** | A live classroom platform. Because a class shouldn't feel like a PDF with a login screen. | `JavaScript` |
-| **[🪪 docprove-sih](https://github.com/oakawol/docprove-sih)** + **[backend](https://github.com/oakawol/backend-docprove)** | A TypeScript front end with a Python back end - the full stack, both halves, no hand-waving. | `TypeScript` `Python` |
+| **[🪪 docprove-sih](https://github.com/oakawol/docprove-sih)** + **[backend](https://github.com/oakawol/backend-docprove)** | A TypeScript front end with a Python back end. The full stack, both halves, no hand-waving. | `TypeScript` `Python` |
 | **[⏰ discord-reminder-bot](https://github.com/oakawol/discord-reminder-bot)** | Your server forgets. The bot doesn't. | `JavaScript` `Discord` |
 | **[🧠 multi-ai-model](https://github.com/oakawol/multi-ai-model)** | Many models walk in. One interface walks out. | `HTML` `AI APIs` |
 
@@ -71,7 +71,23 @@ const oakawol = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,nodejs,vite,docker,sqlite,git,github,vscode&theme=dark&perline=12" alt="Tech stack" />
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=cpp,java,ts,js,py,html,css&theme=dark" alt="Languages" />
+
+**MERN and Web**
+
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,tailwind,vite,threejs&theme=dark" alt="MERN and web" />
+
+**Backend, Data and AI**
+
+<img src="https://skillicons.dev/icons?i=django,fastapi,postgres,mysql,sqlite,redis,tensorflow,pytorch&theme=dark" alt="Backend data AI" />
+
+**Cloud and DevOps**
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,githubactions,linux,git,github&theme=dark" alt="Cloud and DevOps" />
+
+<img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud" /> <img src="https://img.shields.io/badge/MERN%20Stack-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MERN" /> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP" /> <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" /> <img src="https://img.shields.io/badge/AI%20%2F%20LLMs-7c3aed?style=flat-square&logo=openai&logoColor=white" alt="AI LLMs" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
 
 <br/><br/>
 
@@ -92,8 +108,8 @@ const oakawol = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=oakawol&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=06b6d4&text_color=c9d1d9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oakawol&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
+
+
 
 <br/>
 
@@ -117,7 +133,7 @@ const oakawol = {
 
 ## 🧭 Now / Next
 
-- 🔭 **Now:** making Indore Life persistent, private and alive - even when nobody is watching.
+- 🔭 **Now:** making Indore Life persistent, private and alive, even when nobody is watching.
 - 🌱 **Next:** sharper AI NPCs, cleaner real-time sync, fewer moving parts.
 - 💬 **Ask me about:** multiplayer state, Discord bots, or why your WebSocket dropped at midnight.
 - ⚡ **Rule:** if it needs a 40-page doc to explain, the design is the bug.
