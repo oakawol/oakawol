@@ -13,6 +13,8 @@
 
 <img width="100%" src="./assets/divider.svg" alt="divider" />
 
+<img width="190" src="./assets/cube.svg" alt="animated cube" />
+
 </div>
 
 ## 🌙 `whoami`
@@ -47,6 +49,8 @@ const oakawol = {
 | 🎮 Games | 🤖 AI | 🎓 Live Products | ⚡ Realtime |
 |:---:|:---:|:---:|:---:|
 | Persistent worlds and NPCs | Multi model experiments | Classrooms and hackathon builds | WebSockets, bots and sync |
+
+<img width="92%" src="./assets/orbit.svg" alt="orbiting worlds" />
 
 <img width="100%" src="./assets/divider.svg" alt="divider" />
 
@@ -85,6 +89,9 @@ const oakawol = {
 ## 🛠️ Arsenal
 
 <div align="center">
+
+<img width="92%" src="./assets/skills.svg" alt="animated skill bars" />
+
 
 **Languages**
 
@@ -146,6 +153,6 @@ const oakawol = {
 
 ### 🌙 *The moon is up. The build is green. Ship it.*
 
-<img width="100%" src="./assets/banner.svg" alt="Oakawol" />
+<img width="100%" src="./assets/wave.svg" alt="animated waves" />
 
 </div>
