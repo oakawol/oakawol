@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="36" viewBox="0 0 1200 36" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.3" stop-color="#7c3aed"/>
+      <stop offset="0.55" stop-color="#06b6d4"/>
+      <stop offset="0.8" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#0d1117"/>
+      <animate attributeName="x1" values="-0.4;0.4;-0.4" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0.6;1.4;0.6" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="16" width="1120" height="4" rx="2" fill="url(#line)"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.6s" repeatCount="indefinite"/>
+    <polygon points="600,2 618,12 600,22 582,12" fill="#67e8f9"/>
+    <polygon points="582,12 600,22 600,34 582,24" fill="#7c3aed"/>
+    <polygon points="618,12 600,22 600,34 618,24" fill="#312e81"/>
+  </g>
+</svg>
