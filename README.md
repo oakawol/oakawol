@@ -78,9 +78,16 @@ const oakawol = {
 
 | Project | Contribution |
 |:---|:---|
+| **[Neo.mjs](https://github.com/neomjs/neo/pull/23944)** | Converted dock keyboard commands and participation lifecycle modules to Neo classes. Merged |
+| **[Neo.mjs](https://github.com/neomjs/neo/pull/23953)** | Retired four low count coding guideline rules to zero. Merged |
+| **[Neo.mjs](https://github.com/neomjs/neo/pull/23955)** | Burned down the method const baseline outside src. Merged |
+| **[Neo.mjs](https://github.com/neomjs/neo/pull/23962)** | Added the design tokens and CSS variables guide. Merged |
 | **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/pull/71951)** | Daily coding challenge calendar now announces full challenge details to screen readers |
-| **[Neo.mjs](https://github.com/neomjs/neo/pull/23944)** | Converted dock keyboard commands and participation lifecycle modules to Neo classes |
+| **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/pull/71952)** | Fixed copy and cut in the code editor on iPad with a Bluetooth keyboard |
 | **[Kestra](https://github.com/kestra-io/kestra/pull/23686)** | Removed the icon and extra top spacing from the flows search line |
+| **[Actual Budget](https://github.com/actualbudget/actual/pull/9925)** | Migrated spending report month pickers to the shared month picker |
+| **[Bruno](https://github.com/usebruno/bruno/pull/10200)** | HTTP and HTTPS proxying can now run at the same time |
+| **[Apache](https://github.com/apache/comdev-metrics/pull/25)** | Project pages now show when the data was generated |
 
 <img width="100%" src="./assets/divider.svg" alt="divider" />
 
