@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+<style>
+.line{stroke:url(#g);stroke-width:2;fill:none;stroke-dasharray:6 8;opacity:.75}
+.line animate{ }
+.node{fill:#0b1020;stroke:url(#g);stroke-width:2}
+.txt{fill:#e5e7eb;font-family:Arial,sans-serif;font-size:19px;font-weight:700}
+.sub{fill:#9ca3af;font-family:Arial,sans-serif;font-size:13px}
+.center{fill:#e5e7eb;font-family:Arial,sans-serif;font-size:26px;font-weight:800}
+</style>
+</defs>
+<rect width="900" height="420" rx="24" fill="#050816"/>
+<g>
+<path class="line" d="M450 210 C 340 120, 260 80, 170 70"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 210 C 340 180, 260 170, 170 170"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3.4s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 210 C 340 260, 260 300, 170 330"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3.8s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 210 C 560 120, 640 80, 730 70"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3.2s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 210 C 560 180, 640 170, 730 170"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3.6s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 210 C 560 260, 640 300, 730 330"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="4s" repeatCount="indefinite"/></path>
+</g>
+<g text-anchor="middle">
+<circle cx="450" cy="210" r="62" fill="url(#g)"><animate attributeName="r" values="58;66;58" dur="3s" repeatCount="indefinite"/></circle>
+<text x="450" y="205" class="center">oakawol</text>
+<text x="450" y="232" fill="#e0f2fe" font-family="Arial" font-size="13">open source</text>
+</g>
+<g text-anchor="middle">
+<rect class="node" x="60" y="38" width="220" height="64" rx="16"/><text x="170" y="66" class="txt">Neo.mjs</text><text x="170" y="88" class="sub">4 merged</text>
+<rect class="node" x="60" y="138" width="220" height="64" rx="16"/><text x="170" y="166" class="txt">freeCodeCamp</text><text x="170" y="188" class="sub">2 in review</text>
+<rect class="node" x="60" y="298" width="220" height="64" rx="16"/><text x="170" y="326" class="txt">Kestra</text><text x="170" y="348" class="sub">in review</text>
+<rect class="node" x="620" y="38" width="220" height="64" rx="16"/><text x="730" y="66" class="txt">Bruno</text><text x="730" y="88" class="sub">proxy feature</text>
+<rect class="node" x="620" y="138" width="220" height="64" rx="16"/><text x="730" y="166" class="txt">Actual Budget</text><text x="730" y="188" class="sub">in review</text>
+<rect class="node" x="620" y="298" width="220" height="64" rx="16"/><text x="730" y="326" class="txt">Apache</text><text x="730" y="348" class="sub">in review</text>
+</g>
+<circle r="5" fill="#22d3ee"><animateMotion dur="3s" repeatCount="indefinite" path="M450 210 C 340 120, 260 80, 170 70"/></circle>
+<circle r="5" fill="#a78bfa"><animateMotion dur="3.6s" repeatCount="indefinite" path="M450 210 C 560 180, 640 170, 730 170"/></circle>
+<circle r="5" fill="#22d3ee"><animateMotion dur="4s" repeatCount="indefinite" path="M450 210 C 560 260, 640 300, 730 330"/></circle>
+</svg>
