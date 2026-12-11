@@ -1,38 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="440" viewBox="0 0 900 440">
 <defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
-<style>
-.line{stroke:url(#g);stroke-width:2;fill:none;stroke-dasharray:6 8;opacity:.75}
-.line animate{ }
-.node{fill:#0b1020;stroke:url(#g);stroke-width:2}
-.txt{fill:#e5e7eb;font-family:Arial,sans-serif;font-size:19px;font-weight:700}
-.sub{fill:#9ca3af;font-family:Arial,sans-serif;font-size:13px}
-.center{fill:#e5e7eb;font-family:Arial,sans-serif;font-size:26px;font-weight:800}
-</style>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".45" r=".65"><stop offset="0" stop-color="#38bdf8" stop-opacity=".55"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+<filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity=".55"/></filter>
+<clipPath id="clip"><circle cx="450" cy="215" r="66"/></clipPath>
+<style>.line{stroke:url(#g);stroke-width:2.5;fill:none;stroke-dasharray:5 9;opacity:.85}.node{fill:#0b1226;stroke:url(#g);stroke-width:2}.txt{fill:#f3f4f6;font-family:Arial,sans-serif;font-size:20px;font-weight:800}.sub{fill:#9ca3af;font-family:Arial,sans-serif;font-size:13px}</style>
 </defs>
-<rect width="900" height="420" rx="24" fill="#050816"/>
+<rect width="900" height="440" rx="28" fill="#040714"/>
+<circle cx="450" cy="215" r="150" fill="url(#glow)"/>
 <g>
-<path class="line" d="M450 210 C 340 120, 260 80, 170 70"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3s" repeatCount="indefinite"/></path>
-<path class="line" d="M450 210 C 340 180, 260 170, 170 170"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3.4s" repeatCount="indefinite"/></path>
-<path class="line" d="M450 210 C 340 260, 260 300, 170 330"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3.8s" repeatCount="indefinite"/></path>
-<path class="line" d="M450 210 C 560 120, 640 80, 730 70"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3.2s" repeatCount="indefinite"/></path>
-<path class="line" d="M450 210 C 560 180, 640 170, 730 170"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="3.6s" repeatCount="indefinite"/></path>
-<path class="line" d="M450 210 C 560 260, 640 300, 730 330"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="4s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 215 C 340 120, 270 82, 180 72"><animate attributeName="stroke-dashoffset" from="120" to="0" dur="2.8s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 215 C 340 190, 270 178, 180 178"><animate attributeName="stroke-dashoffset" from="120" to="0" dur="3.2s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 215 C 340 280, 270 322, 180 348"><animate attributeName="stroke-dashoffset" from="120" to="0" dur="3.6s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 215 C 560 120, 630 82, 720 72"><animate attributeName="stroke-dashoffset" from="120" to="0" dur="3s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 215 C 560 190, 630 178, 720 178"><animate attributeName="stroke-dashoffset" from="120" to="0" dur="3.4s" repeatCount="indefinite"/></path>
+<path class="line" d="M450 215 C 560 280, 630 322, 720 348"><animate attributeName="stroke-dashoffset" from="120" to="0" dur="3.8s" repeatCount="indefinite"/></path>
 </g>
-<g text-anchor="middle">
-<circle cx="450" cy="210" r="62" fill="url(#g)"><animate attributeName="r" values="58;66;58" dur="3s" repeatCount="indefinite"/></circle>
-<text x="450" y="205" class="center">oakawol</text>
-<text x="450" y="232" fill="#e0f2fe" font-family="Arial" font-size="13">open source</text>
+<g filter="url(#shadow)">
+<circle cx="450" cy="215" r="76" fill="none" stroke="url(#g)" stroke-width="3" stroke-dasharray="8 10"><animateTransform attributeName="transform" type="rotate" from="0 450 215" to="360 450 215" dur="18s" repeatCount="indefinite"/></circle>
+<image x="384" y="149" width="132" height="132" clip-path="url(#clip)" xlink:href="data:image/jpeg;base64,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"/>
+<circle cx="450" cy="215" r="66" fill="none" stroke="#e0f2fe" stroke-width="2" opacity=".8"/>
+<ellipse cx="425" cy="175" rx="34" ry="16" fill="#fff" opacity=".18" transform="rotate(-24 425 175)"/>
 </g>
-<g text-anchor="middle">
-<rect class="node" x="60" y="38" width="220" height="64" rx="16"/><text x="170" y="66" class="txt">Neo.mjs</text><text x="170" y="88" class="sub">4 merged</text>
-<rect class="node" x="60" y="138" width="220" height="64" rx="16"/><text x="170" y="166" class="txt">freeCodeCamp</text><text x="170" y="188" class="sub">2 in review</text>
-<rect class="node" x="60" y="298" width="220" height="64" rx="16"/><text x="170" y="326" class="txt">Kestra</text><text x="170" y="348" class="sub">in review</text>
-<rect class="node" x="620" y="38" width="220" height="64" rx="16"/><text x="730" y="66" class="txt">Bruno</text><text x="730" y="88" class="sub">proxy feature</text>
-<rect class="node" x="620" y="138" width="220" height="64" rx="16"/><text x="730" y="166" class="txt">Actual Budget</text><text x="730" y="188" class="sub">in review</text>
-<rect class="node" x="620" y="298" width="220" height="64" rx="16"/><text x="730" y="326" class="txt">Apache</text><text x="730" y="348" class="sub">in review</text>
+<text x="450" y="322" text-anchor="middle" fill="#f9fafb" font-family="Arial" font-size="25" font-weight="800">oakawol</text>
+<g text-anchor="middle" filter="url(#shadow)">
+<rect class="node" x="65" y="38" width="230" height="68" rx="18"/><text x="180" y="68" class="txt">Neo.mjs</text><text x="180" y="91" class="sub">4 merged</text>
+<rect class="node" x="65" y="144" width="230" height="68" rx="18"/><text x="180" y="174" class="txt">freeCodeCamp</text><text x="180" y="197" class="sub">2 in review</text>
+<rect class="node" x="65" y="314" width="230" height="68" rx="18"/><text x="180" y="344" class="txt">Kestra</text><text x="180" y="367" class="sub">in review</text>
+<rect class="node" x="605" y="38" width="230" height="68" rx="18"/><text x="720" y="68" class="txt">Bruno</text><text x="720" y="91" class="sub">proxy feature</text>
+<rect class="node" x="605" y="144" width="230" height="68" rx="18"/><text x="720" y="174" class="txt">Actual Budget</text><text x="720" y="197" class="sub">in review</text>
+<rect class="node" x="605" y="314" width="230" height="68" rx="18"/><text x="720" y="344" class="txt">Apache</text><text x="720" y="367" class="sub">in review</text>
 </g>
-<circle r="5" fill="#22d3ee"><animateMotion dur="3s" repeatCount="indefinite" path="M450 210 C 340 120, 260 80, 170 70"/></circle>
-<circle r="5" fill="#a78bfa"><animateMotion dur="3.6s" repeatCount="indefinite" path="M450 210 C 560 180, 640 170, 730 170"/></circle>
-<circle r="5" fill="#22d3ee"><animateMotion dur="4s" repeatCount="indefinite" path="M450 210 C 560 260, 640 300, 730 330"/></circle>
+<circle r="6" fill="#22d3ee"><animateMotion dur="2.8s" repeatCount="indefinite" path="M450 215 C 340 120, 270 82, 180 72"/></circle>
+<circle r="6" fill="#a78bfa"><animateMotion dur="3.4s" repeatCount="indefinite" path="M450 215 C 560 190, 630 178, 720 178"/></circle>
+<circle r="6" fill="#22d3ee"><animateMotion dur="3.8s" repeatCount="indefinite" path="M450 215 C 560 280, 630 322, 720 348"/></circle>
 </svg>
