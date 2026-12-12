@@ -78,7 +78,7 @@ const oakawol = {
 
 <img width="100%" src="./assets/opensource.gif" alt="oakawol open source map" />
 
-**4 merged · 7 in review**
+**10 merged · 7 in review**
 
 [Neo.mjs](https://github.com/neomjs/neo/pull/23962) · [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/pull/71952) · [Kestra](https://github.com/kestra-io/kestra/pull/23698) · [Bruno](https://github.com/usebruno/bruno/pull/10200) · [Actual Budget](https://github.com/actualbudget/actual/pull/9925) · [Apache](https://github.com/apache/comdev-metrics/pull/25)
 
