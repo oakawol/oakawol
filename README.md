@@ -78,9 +78,11 @@ const oakawol = {
 
 <img width="100%" src="./assets/opensource.gif" alt="oakawol open source map" />
 
-**10 merged · 7 in review**
+<!-- opensource:start -->
+**10 merged · 12 in review**
 
-[Neo.mjs](https://github.com/neomjs/neo/pull/23962) · [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/pull/71952) · [Kestra](https://github.com/kestra-io/kestra/pull/23698) · [Bruno](https://github.com/usebruno/bruno/pull/10200) · [Actual Budget](https://github.com/actualbudget/actual/pull/9925) · [Apache](https://github.com/apache/comdev-metrics/pull/25)
+[Neo.mjs](https://github.com/neomjs/neo) · [RustyFiles](https://github.com/gelenmedya/rustyfiles) · [Kestra](https://github.com/kestra-io/kestra) · [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · [Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga) · [Bruno](https://github.com/usebruno/bruno) · [Actual Budget](https://github.com/actualbudget/actual) · [Apache](https://github.com/apache/comdev-metrics)
+<!-- opensource:end -->
 
 <img width="100%" src="./assets/divider.svg" alt="divider" />
 
