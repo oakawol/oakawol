@@ -27,6 +27,7 @@ const oakawol = {
     "Nexora: realtime live classroom platform",
     "DocProve: AI document verification, OCR and face match",
     "Rail Samanvay: AI railway block planning for Indian Railways (SIH 2025)",
+    "Oakawol Calorie Tracker: iOS and Android app with AI food recognition",
     "Discord bots, multi model AI tools, 3D concept sites",
   ],
   stack: {
