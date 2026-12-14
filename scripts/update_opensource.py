@@ -23,6 +23,9 @@ DISPLAY = {
     "apache/comdev-metrics": "Apache",
     "gelenmedya/rustyfiles": "RustyFiles",
     "hannahro15/Musical-Match-Saga": "Musical Match Saga",
+    "grafana/grafana": "Grafana",
+    "hoppscotch/hoppscotch": "Hoppscotch",
+    "topoteretes/cognee": "Cognee",
 }
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -172,7 +175,7 @@ def update_readme(rows):
     opened = sum(r[2] for r in rows)
     count_line = "**" + str(merged) + " merged · " + str(opened) + " in review**"
     links = []
-    for repo, m, o in rows[:8]:
+    for repo, m, o in rows:
         name = DISPLAY.get(repo, repo.split("/")[1])
         links.append("[" + name + "](https://github.com/" + repo + ")")
     block = count_line + "\n\n" + " · ".join(links)
