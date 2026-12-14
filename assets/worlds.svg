@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+<defs><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#312e81"/><stop offset="1" stop-color="#0e7490"/></linearGradient></defs>
+<g font-family="Segoe UI Arial">
+<g><rect x="20" y="35" width="270" height="180" rx="26" fill="url(#a)"><animate attributeName="y" values="35;27;35" dur="4s" repeatCount="indefinite"/></rect><text x="48" y="92" font-size="42">🌃</text><text x="48" y="140" font-size="27" font-weight="800" fill="#fff">Indore Life</text><text x="48" y="175" font-size="18" fill="#cffafe">A living city sim</text></g>
+<g><rect x="315" y="35" width="270" height="180" rx="26" fill="#3b0764"><animate attributeName="y" values="27;35;27" dur="4.4s" repeatCount="indefinite"/></rect><text x="343" y="92" font-size="42">🍎</text><text x="343" y="140" font-size="27" font-weight="800" fill="#fff">Calorie Tracker</text><text x="343" y="175" font-size="18" fill="#f5d0fe">AI sees your food</text></g>
+<g><rect x="610" y="35" width="270" height="180" rx="26" fill="#082f49"><animate attributeName="y" values="35;27;35" dur="4.8s" repeatCount="indefinite"/></rect><text x="638" y="92" font-size="42">🎓</text><text x="638" y="140" font-size="27" font-weight="800" fill="#fff">Nexora</text><text x="638" y="175" font-size="18" fill="#bae6fd">Live classrooms</text></g>
+<g><rect x="905" y="35" width="270" height="180" rx="26" fill="#052e16"><animate attributeName="y" values="27;35;27" dur="5.2s" repeatCount="indefinite"/></rect><text x="933" y="92" font-size="42">🌍</text><text x="933" y="140" font-size="27" font-weight="800" fill="#fff">Open Source</text><text x="933" y="175" font-size="18" fill="#bbf7d0">Ships every week</text></g>
+</g></svg>
