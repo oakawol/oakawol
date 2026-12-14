@@ -25,6 +25,7 @@ builds:
   - "Nexora: a realtime live classroom platform"
   - "DocProve: AI document checks with OCR and face match"
   - "Rail Samanvay: railway block planning for Indian Railways"
+  - "Pixel Studio Gemini: game sprites with Google AI Studio"
   - "Discord bots and multi model AI tools"
 principle: "Best code is the code that ships. Then it survives real users."
 currently: "Building Indore Life and Oakawol Calorie Tracker. 68 open source PRs merged and more in review."
@@ -52,6 +53,7 @@ currently: "Building Indore Life and Oakawol Calorie Tracker. 68 open source PRs
 | **[🍎 Oakawol Calorie Tracker](https://oakawol.online)** | A cozy iOS and Android tracker. Snap your food. AI reads it. Your companion keeps you honest. | `React Native` `AI Vision` `Apple Health` |
 | **[🎓 Nexora](https://github.com/oakawol/nexora)** | A live classroom that feels alive. Not a PDF with a login screen. | `JavaScript` `WebSocket` |
 | **[🪪 DocProve](https://github.com/oakawol/docprove-sih)** | AI document verification with OCR and face match. Built for SIH. | `TypeScript` `Python` `OCR` |
+| **[🎨 Pixel Studio Gemini](https://github.com/oakawol/pixel-studio-gemini)** | A pixel art studio built around Google AI Studio. Sprites. Animation. Game ready exports. | `TypeScript` `Next.js` `Gemini` |
 | **[🧠 Multi AI Model](https://github.com/oakawol/multi-ai-model)** | Many models walk in. One clean interface walks out. | `JavaScript` `AI APIs` |
 | **[⏰ Oakawol Bot](https://github.com/oakawol/discord-reminder-bot)** | Your server forgets. The bot does not. | `JavaScript` `Discord` |
 
