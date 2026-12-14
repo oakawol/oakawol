@@ -27,7 +27,7 @@ builds:
   - "Rail Samanvay: railway block planning for Indian Railways"
   - "Discord bots and multi model AI tools"
 principle: "Best code is the code that ships. Then it survives real users."
-currently: "Turning Indore into a playable persistent world"
+currently: "Building Indore Life and Oakawol Calorie Tracker. 68 open source PRs merged and more in review."
 ```
 
 > I do not collect tutorials. I build worlds. I wire them to realtime servers. I give the people inside a memory. Then I find out what breaks at 2 a.m.
