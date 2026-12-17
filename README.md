@@ -66,7 +66,7 @@ currently: "Building Indore Life and Oakawol Calorie Tracker. 84 open source PRs
 <img width="100%" src="./assets/opensource.gif" alt="oakawol open source map" />
 
 <!-- opensource:start -->
-**113 merged · 16 in review**
+**118 merged · 18 in review**
 
 [RustyFiles](https://github.com/gelenmedya/rustyfiles) · [Neo.mjs](https://github.com/neomjs/neo) · [freefall](https://github.com/walidboulanouar/freefall) · [Actual Budget](https://github.com/actualbudget/actual) · [Kestra](https://github.com/kestra-io/kestra) · [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · [Hoppscotch](https://github.com/hoppscotch/hoppscotch) · [Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga) · [Apache](https://github.com/apache/comdev-metrics) · [Grafana](https://github.com/grafana/grafana) · [Cognee](https://github.com/topoteretes/cognee) · [Bruno](https://github.com/usebruno/bruno)
 <!-- opensource:end -->
