@@ -28,7 +28,7 @@ builds:
   - "Pixel Studio Gemini: game sprites with Google AI Studio"
   - "Discord bots and multi model AI tools"
 principle: "Best code is the code that ships. Then it survives real users."
-currently: "Building Indore Life and Oakawol Calorie Tracker. 84 open source PRs merged and more in review."
+currently: "Building Indore Life and Oakawol Calorie Tracker. 133 open source PRs merged and more in review."
 ```
 
 > I do not collect tutorials. I build worlds. I wire them to realtime servers. I give the people inside a memory. Then I find out what breaks at 2 a.m.
@@ -68,7 +68,7 @@ currently: "Building Indore Life and Oakawol Calorie Tracker. 84 open source PRs
 <!-- opensource:start -->
 **133 merged · 20 in review**
 
-[RustyFiles](https://github.com/gelenmedya/rustyfiles) · [Neo.mjs](https://github.com/neomjs/neo) · [freefall](https://github.com/walidboulanouar/freefall) · [Actual Budget](https://github.com/actualbudget/actual) · [Kestra](https://github.com/kestra-io/kestra) · [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · [Hoppscotch](https://github.com/hoppscotch/hoppscotch) · [Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga) · [Apache](https://github.com/apache/comdev-metrics) · [Grafana](https://github.com/grafana/grafana) · [Cognee](https://github.com/topoteretes/cognee) · [Bruno](https://github.com/usebruno/bruno)
+[RustyFiles](https://github.com/gelenmedya/rustyfiles) · [Neo.mjs](https://github.com/neomjs/neo) · [Freefall](https://github.com/walidboulanouar/freefall) · [Actual Budget](https://github.com/actualbudget/actual) · [Kestra](https://github.com/kestra-io/kestra) · [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) · [Hoppscotch](https://github.com/hoppscotch/hoppscotch) · [Musical Match Saga](https://github.com/hannahro15/Musical-Match-Saga) · [Apache](https://github.com/apache/comdev-metrics) · [Grafana](https://github.com/grafana/grafana) · [Cognee](https://github.com/topoteretes/cognee) · [Bruno](https://github.com/usebruno/bruno)
 <!-- opensource:end -->
 
 </div>
