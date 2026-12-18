@@ -26,6 +26,7 @@ DISPLAY = {
     "grafana/grafana": "Grafana",
     "hoppscotch/hoppscotch": "Hoppscotch",
     "topoteretes/cognee": "Cognee",
+    "walidboulanouar/freefall": "Freefall",
 }
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
