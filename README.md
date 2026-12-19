@@ -28,7 +28,7 @@ builds:
   - "Pixel Studio Gemini: game sprites with Google AI Studio"
   - "Discord bots and multi model AI tools"
 principle: "Best code is the code that ships. Then it survives real users."
-currently: "Building Indore Life and Oakawol Calorie Tracker. 133 open source PRs merged and more in review."
+currently: "Building Indore Life and Oakawol Calorie Tracker. 146 open source PRs merged and more in review."
 ```
 
 > I do not collect tutorials. I build worlds. I wire them to realtime servers. I give the people inside a memory. Then I find out what breaks at 2 a.m.
