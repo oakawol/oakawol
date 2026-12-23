@@ -21,6 +21,7 @@ name: oakawol
 pronouns: he/him
 builds:
   - "Indore Life: a persistent city sim with AI people who remember"
+  - "Trinetra: an autonomous driving demo in an Indian city"
   - "Oakawol Calorie Tracker: iOS and Android with AI food recognition"
   - "Nexora: a realtime live classroom platform"
   - "DocProve: AI document checks with OCR and face match"
@@ -50,6 +51,7 @@ currently: "Building Indore Life and Oakawol Calorie Tracker. 146 open source PR
 | Project | The idea | Built with |
 |:---|:---|:---|
 | **[🌃 Indore Life](https://github.com/oakawol/Sims4)** | A private co op life and crime sim in a fictional Indore. AI people remember you and the city keeps moving while you sleep. | `TypeScript` `Phaser` `Node` `WebSocket` `SQLite` |
+| **[🚗 Trinetra](https://github.com/oakawol/trinetra)** | A self driving demo in a browser city. The car reads the road and explains every decision. Live at [oakawol.online/trinetra](https://oakawol.online/trinetra/). | `JavaScript` `Three.js` `WebGL` |
 | **[🍎 Oakawol Calorie Tracker](https://oakawol.online)** | A cozy iOS and Android tracker. Snap your food. AI reads it. Your companion keeps you honest. | `React Native` `AI Vision` `Apple Health` |
 | **[🎓 Nexora](https://github.com/oakawol/nexora)** | A live classroom that feels alive. Not a PDF with a login screen. | `JavaScript` `WebSocket` |
 | **[🪪 DocProve](https://github.com/oakawol/docprove-sih)** | AI document verification with OCR and face match. Built for SIH. | `TypeScript` `Python` `OCR` |
